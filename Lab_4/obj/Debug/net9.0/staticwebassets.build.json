@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "Hash": "qSv+VU+5jOwoDBljMeAiu7w+RupNBrJyENTsMJZolR8=",
+  "Source": "Lab_4",
+  "BasePath": "_content/Lab_4",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Lab_4\\wwwroot",
+      "Source": "Lab_4",
+      "ContentRoot": "C:\\Users\\Wunhh\\Desktop\\school\\Backend-DEV\\Lab_4\\wwwroot\\",
+      "BasePath": "_content/Lab_4",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\Wunhh\\Desktop\\school\\Backend-DEV\\Lab_4\\wwwroot\\uploads\\Nguyen Chi Huy - CV.pdf",
+      "SourceId": "Lab_4",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Wunhh\\Desktop\\school\\Backend-DEV\\Lab_4\\wwwroot\\",
+      "BasePath": "_content/Lab_4",
+      "RelativePath": "uploads/Nguyen Chi Huy - CV#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "o2djuhfdff",
+      "Integrity": "8LqZrpR0VP5S0BU3kuuI+1jIEuKFYXS69qj++PCINNw=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\uploads\\Nguyen Chi Huy - CV.pdf"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "uploads/Nguyen Chi Huy - CV.o2djuhfdff.pdf",
+      "AssetFile": "C:\\Users\\Wunhh\\Desktop\\school\\Backend-DEV\\Lab_4\\wwwroot\\uploads\\Nguyen Chi Huy - CV.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "84866"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8LqZrpR0VP5S0BU3kuuI+1jIEuKFYXS69qj++PCINNw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 12 Nov 2025 01:29:09 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "o2djuhfdff"
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/Nguyen Chi Huy - CV.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-8LqZrpR0VP5S0BU3kuuI+1jIEuKFYXS69qj++PCINNw="
+        }
+      ]
+    },
+    {
+      "Route": "uploads/Nguyen Chi Huy - CV.pdf",
+      "AssetFile": "C:\\Users\\Wunhh\\Desktop\\school\\Backend-DEV\\Lab_4\\wwwroot\\uploads\\Nguyen Chi Huy - CV.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "84866"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8LqZrpR0VP5S0BU3kuuI+1jIEuKFYXS69qj++PCINNw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 12 Nov 2025 01:29:09 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-8LqZrpR0VP5S0BU3kuuI+1jIEuKFYXS69qj++PCINNw="
+        }
+      ]
+    }
+  ]
+}

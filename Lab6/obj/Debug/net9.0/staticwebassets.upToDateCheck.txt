@@ -1,0 +1,2 @@
+C:\Users\Wunhh\Desktop\school\Backend-DEV\Lab6\wwwroot\index.html
+wwwroot\index.html

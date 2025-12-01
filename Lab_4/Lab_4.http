@@ -1,0 +1,70 @@
+﻿@Lab_4_HostAddress = https://localhost:7097
+
+GET {{Lab_4_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{Lab_4_HostAddress}}/api/carousel
+
+###
+
+POST {{Lab_4_HostAddress}}/api/carousel
+Content-Type: application/json
+
+{
+  "imageUrl": "https://cdn.example.com/banners/featured-2.png",
+  "title": "S? ki?n Black Friday",
+  "description": "Deal s?c 24h – s? l??ng có h?n.",
+  "linkUrl": "https://example.com/black-friday",
+  "order": 2,
+  "isActive": true,
+  "createdDate": "2025-11-01T12:00:00Z",
+  "updatedDate": null
+}
+
+
+###
+
+@id=1
+GET {{Lab_4_HostAddress}}/api/carousel/{{id}}
+
+###
+
+POST {{Lab_4_HostAddress}}/api/carousel/update?id={{id}}
+Content-Type: application/json
+
+{
+  "imageUrl": "hehehehehehe",
+  "title": "Sự kiện Black Friday",
+  "description": "Deal sốc 24h – số lượng có hạn.",
+  "linkUrl": "https://example.com/black-friday",
+  "order": 2,
+  "isActive": true,
+  "createdDate": "2025-11-01T12:00:00",
+  "updatedDate": null
+}
+
+###
+
+POST {{Lab_4_HostAddress}}/api/carousel/update?id={{id}}
+Content-Type: application/json
+
+{
+  //Carousel
+}
+
+###
+
+GET {{Lab_4_HostAddress}}/api/user/me
+
+###
+
+POST {{Lab_4_HostAddress}}/api/user/register
+Content-Type: application/json
+
+{
+  //RegisterDTO
+}
+
+###

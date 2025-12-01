@@ -1,0 +1,666 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real-Time Chat App - Group + Private Chat</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f0f0f0;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            gap: 20px;
+        }
+
+        .sidebar {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .chat-container {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            color: #333;
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+
+        .status {
+            text-align: center;
+            padding: 10px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        .connected {
+            background-color: #c8e6c9;
+            color: #2e7d32;
+        }
+
+        .disconnected {
+            background-color: #ffcdd2;
+            color: #c62828;
+        }
+
+        .user-section {
+            margin-bottom: 20px;
+        }
+
+        .create-room {
+            margin-bottom: 20px;
+        }
+
+            .create-room input {
+                width: 100%;
+                padding: 8px;
+                border: 1px solid #ddd;
+                border-radius: 5px;
+                margin-bottom: 8px;
+                font-size: 13px;
+            }
+
+            .create-room button {
+                width: 100%;
+                padding: 8px;
+                background-color: #4caf50;
+                color: white;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+                font-size: 13px;
+            }
+
+                .create-room button:hover {
+                    background-color: #45a049;
+                }
+
+        .rooms-list {
+            margin-top: 20px;
+        }
+
+        .room-item {
+            padding: 10px;
+            margin-bottom: 8px;
+            background-color: #f5f5f5;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+            .room-item:hover {
+                background-color: #e3f2fd;
+            }
+
+            .room-item.active {
+                background-color: #1976d2;
+                color: white;
+                font-weight: bold;
+            }
+
+            .room-item.joined {
+                border-left: 4px solid #4caf50;
+            }
+
+        .room-name {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .room-actions {
+            display: flex;
+            gap: 5px;
+            margin-top: 5px;
+        }
+
+        .btn-join, .btn-leave {
+            padding: 5px 10px;
+            border: none;
+            border-radius: 3px;
+            cursor: pointer;
+            font-size: 12px;
+        }
+
+        .btn-join {
+            background-color: #4caf50;
+            color: white;
+        }
+
+        .btn-leave {
+            background-color: #f44336;
+            color: white;
+        }
+
+        .current-room {
+            padding: 10px;
+            background-color: #e3f2fd;
+            border-radius: 5px;
+            margin-bottom: 15px;
+            text-align: center;
+            font-weight: bold;
+            color: #1976d2;
+        }
+
+        #messagesList {
+            list-style: none;
+            padding: 0;
+            height: 400px;
+            overflow-y: auto;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            padding: 15px;
+            margin-bottom: 20px;
+            background-color: #fafafa;
+        }
+
+            #messagesList li {
+                padding: 10px;
+                margin-bottom: 10px;
+                background-color: #e3f2fd;
+                border-radius: 5px;
+                word-wrap: break-word;
+            }
+
+                #messagesList li.system-message {
+                    background-color: #fff3e0;
+                    text-align: center;
+                    font-style: italic;
+                    color: #e65100;
+                }
+
+                #messagesList li.private-message {
+                    background-color: #fce4ec;
+                    border-left: 4px solid #ec407a;
+                }
+
+        .user-name {
+            font-weight: bold;
+            color: #1976d2;
+        }
+
+        .input-group {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        input[type="text"] {
+            flex: 1;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .user-section .input-group input {
+            flex: 1 1 auto;
+            min-width: 0;
+        }
+
+        .user-section .input-group button {
+            flex: 0 0 auto;
+            padding: 8px 12px;
+            font-size: 13px;
+            white-space: nowrap;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: #1976d2;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+            button:hover {
+                background-color: #1565c0;
+            }
+
+            button:disabled {
+                background-color: #ccc;
+                cursor: not-allowed;
+            }
+
+        .online-users {
+            margin-top: 20px;
+        }
+
+            .online-users select {
+                width: 100%;
+                padding: 8px;
+                border-radius: 5px;
+                border: 1px solid #ddd;
+                font-size: 13px;
+            }
+
+        .private-chat {
+            margin-top: 20px;
+            padding: 10px;
+            border-radius: 8px;
+            background-color: #f9fbe7;
+            border: 1px solid #e6ee9c;
+        }
+
+            .private-chat h2 {
+                margin-top: 0;
+                font-size: 16px;
+            }
+
+        .label-small {
+            font-size: 13px;
+            color: #555;
+            margin-bottom: 5px;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="sidebar">
+            <h2>Group + Private Chat</h2>
+
+            <div id="status" class="status disconnected">Disconnected</div>
+
+            <div class="user-section">
+                <label class="label-small">Your Name:</label>
+                <div class="input-group">
+                    <input type="text" id="userInput" placeholder="Enter your name" />
+                    <button id="registerButton">Set Name</button>
+                </div>
+            </div>
+
+            <div class="create-room">
+                <label class="label-small">Create New Room:</label>
+                <input type="text" id="newRoomInput" placeholder="Room name..." />
+                <button onclick="createRoom()">Create Room</button>
+            </div>
+
+            <div class="rooms-list">
+                <h2>Available Rooms</h2>
+                <div id="roomsList"></div>
+            </div>
+
+            <div class="online-users">
+                <h2>Online Users</h2>
+                <select id="privateRecipientSelect">
+                    <option value="">-- Select user --</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="chat-container">
+            <h1>Real-Time Chat Application</h1>
+
+            <div id="currentRoom" class="current-room">
+                Select a room to start chatting
+            </div>
+
+            <ul id="messagesList"></ul>
+
+            <div class="input-group">
+                <input type="text" id="messageInput" placeholder="Type your message..." disabled />
+                <button id="sendButton" disabled>Send</button>
+            </div>
+
+            <div class="private-chat">
+                <h2>Private Message</h2>
+                <label class="label-small">Message to selected online user:</label>
+                <div class="input-group">
+                    <input type="text" id="privateMessageInput" placeholder="Type private message..." />
+                    <button id="sendPrivateButton">Send Private</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/8.0.0/signalr.min.js"></script>
+
+    <script>
+        const userInput = document.getElementById("userInput");
+        const registerButton = document.getElementById("registerButton");
+
+        const messageInput = document.getElementById("messageInput");
+        const sendButton = document.getElementById("sendButton");
+        const messagesList = document.getElementById("messagesList");
+        const statusDiv = document.getElementById("status");
+        const roomsList = document.getElementById("roomsList");
+        const currentRoomDiv = document.getElementById("currentRoom");
+        const newRoomInput = document.getElementById("newRoomInput");
+
+        const privateRecipientSelect = document.getElementById("privateRecipientSelect");
+        const privateMessageInput = document.getElementById("privateMessageInput");
+        const sendPrivateButton = document.getElementById("sendPrivateButton");
+
+        let currentRoom = null;
+        let joinedRooms = new Set();
+        let availableRooms = [];
+        let isRegistered = false;
+
+        const connection = new signalR.HubConnectionBuilder()
+            .withUrl("https://localhost:7276/chathub", {
+                accessTokenFactory: () => localStorage.getItem("authToken")
+            })
+            .withAutomaticReconnect()
+            .build();
+
+        connection.on("ReceiveRoomsList", function (rooms) {
+            availableRooms = rooms;
+            displayRooms();
+        });
+
+        connection.on("RoomCreated", function (roomName) {
+            alert(`Room "${roomName}" created!`);
+        });
+
+        connection.on("ReceiveMessage", function (user, message) {
+            const li = document.createElement("li");
+            li.innerHTML = `<span class="user-name">${user}:</span> ${message}`;
+            messagesList.appendChild(li);
+            messagesList.scrollTop = messagesList.scrollHeight;
+        });
+
+        connection.on("ReceiveGroupMessage", function (roomName, user, message) {
+            if (roomName === currentRoom) {
+                const li = document.createElement("li");
+                li.innerHTML = `<span class="user-name">${user}:</span> ${message}`;
+                messagesList.appendChild(li);
+                messagesList.scrollTop = messagesList.scrollHeight;
+            }
+        });
+
+        connection.on("UserJoined", function (user, roomName) {
+            if (roomName === currentRoom) {
+                const li = document.createElement("li");
+                li.className = "system-message";
+                li.textContent = `${user} joined the room`;
+                messagesList.appendChild(li);
+                messagesList.scrollTop = messagesList.scrollHeight;
+            }
+        });
+
+        connection.on("UserLeft", function (user, roomName) {
+            if (roomName === currentRoom) {
+                const li = document.createElement("li");
+                li.className = "system-message";
+                li.textContent = `${user} left the room`;
+                messagesList.appendChild(li);
+                messagesList.scrollTop = messagesList.scrollHeight;
+            }
+        });
+
+        connection.on("JoinedRoom", function (roomName, user) {
+            joinedRooms.add(roomName);
+            displayRooms();
+            console.log(`Joined: ${roomName}`);
+        });
+
+        connection.on("LeftRoom", function (roomName) {
+            joinedRooms.delete(roomName);
+            displayRooms();
+            console.log(`Left: ${roomName}`);
+        });
+
+        connection.on("RoomError", function (errorMessage) {
+            alert(errorMessage);
+        });
+
+        connection.on("UserError", function (errorMessage) {
+            alert(errorMessage);
+        });
+
+        connection.on("OnlineUsersUpdated", function (users) {
+            privateRecipientSelect.innerHTML = '<option value="">-- Select user --</option>';
+
+            users.forEach(u => {
+                const option = document.createElement("option");
+                option.value = u.connectionId;
+                option.textContent = u.username;
+                privateRecipientSelect.appendChild(option);
+            });
+        });
+
+        connection.on("ReceivePrivateMessage", function (user, message) {
+            const li = document.createElement("li");
+            li.className = "private-message";
+            li.innerHTML = `<span class="user-name">${user} (private):</span> ${message}`;
+            messagesList.appendChild(li);
+            messagesList.scrollTop = messagesList.scrollHeight;
+        });
+
+        connection.start()
+            .then(function () {
+                console.log("Connected to SignalR hub!");
+                statusDiv.textContent = "Connected";
+                statusDiv.className = "status connected";
+
+                connection.invoke("GetRooms");
+            })
+            .catch(function (err) {
+                console.error("Connection failed: ", err);
+                statusDiv.textContent = "Connection Failed";
+                statusDiv.className = "status disconnected";
+            });
+
+        async function registerUser() {
+            const username = userInput.value.trim();
+
+            if (!username) {
+                alert("Please enter your name");
+                return;
+            }
+
+            try {
+                await connection.invoke("RegisterUser", username);
+                isRegistered = true;
+                console.log("User registered:", username);
+            } catch (err) {
+                console.error("Error registering user:", err);
+            }
+        }
+
+        registerButton.addEventListener("click", registerUser);
+
+        userInput.addEventListener("keypress", function (event) {
+            if (event.key === "Enter") {
+                registerUser();
+            }
+        });
+
+        function displayRooms() {
+            roomsList.innerHTML = "";
+
+            availableRooms.forEach(room => {
+                const roomDiv = document.createElement("div");
+                roomDiv.className = "room-item";
+
+                if (joinedRooms.has(room)) {
+                    roomDiv.classList.add("joined");
+                }
+                if (currentRoom === room) {
+                    roomDiv.classList.add("active");
+                }
+
+                roomDiv.innerHTML = `
+                            <div class="room-name">${room}</div>
+                            <div class="room-actions">
+                                ${joinedRooms.has(room)
+                        ? `<button class="btn-leave" onclick="leaveRoom('${room}')">Leave</button>`
+                        : `<button class="btn-join" onclick="joinRoom('${room}')">Join</button>`
+                    }
+                            </div>
+                        `;
+
+                roomDiv.onclick = (e) => {
+                    if (!e.target.classList.contains("btn-join") &&
+                        !e.target.classList.contains("btn-leave")) {
+                        selectRoom(room);
+                    }
+                };
+
+                roomsList.appendChild(roomDiv);
+            });
+        }
+
+        async function createRoom() {
+            const roomName = newRoomInput.value.trim();
+
+            if (!roomName) {
+                alert("Please enter a room name");
+                return;
+            }
+
+            try {
+                await connection.invoke("CreateRoom", roomName);
+                newRoomInput.value = "";
+            } catch (err) {
+                console.error("Error creating room:", err);
+            }
+        }
+
+        async function joinRoom(roomName) {
+            const user = userInput.value.trim() || "Anonymous";
+
+            try {
+                await connection.invoke("JoinRoom", roomName, user);
+                selectRoom(roomName);
+            } catch (err) {
+                console.error("Error joining room:", err);
+            }
+        }
+
+        async function leaveRoom(roomName) {
+            const user = userInput.value.trim() || "Anonymous";
+
+            try {
+                await connection.invoke("LeaveRoom", roomName, user);
+
+                if (currentRoom === roomName) {
+                    currentRoom = null;
+                    currentRoomDiv.textContent = "Select a room to start chatting";
+                    messageInput.disabled = true;
+                    sendButton.disabled = true;
+                    messagesList.innerHTML = "";
+                }
+            } catch (err) {
+                console.error("Error leaving room:", err);
+            }
+        }
+
+        function selectRoom(roomName) {
+            if (!joinedRooms.has(roomName)) {
+                alert("Please join the room first!");
+                return;
+            }
+
+            currentRoom = roomName;
+            currentRoomDiv.textContent = `Room: ${roomName}`;
+            messageInput.disabled = false;
+            sendButton.disabled = false;
+            messageInput.focus();
+            messagesList.innerHTML = "";
+            displayRooms();
+
+            fetch(`https://localhost:7276/api/message?roomName=${encodeURIComponent(roomName)}&messageType=Group`, {
+                headers: {
+                    "Authorization": "Bearer " + localStorage.getItem("authToken")
+                }
+            })
+                .then(res => res.json())
+                .then(data => {
+                    data.forEach(msg => {
+                        const li = document.createElement("li");
+                        li.innerHTML = msg.messageBody; // messageBody đã chứa "Alice: Hello"
+                        messagesList.appendChild(li);
+                    });
+                    messagesList.scrollTop = messagesList.scrollHeight;
+                })
+                .catch(err => console.error("Error loading chat history:", err));
+        }
+
+        function sendMessage() {
+            if (!currentRoom) {
+                alert("Please select a room!");
+                return;
+            }
+
+            const user = userInput.value.trim() || "Anonymous";
+            const message = messageInput.value.trim();
+
+            if (message) {
+                connection.invoke("SendGroupMessage", currentRoom, user, message)
+                    .catch(function (err) {
+                        console.error("Error sending message: ", err);
+                    });
+
+                messageInput.value = "";
+            }
+        }
+
+        sendButton.addEventListener("click", sendMessage);
+
+        messageInput.addEventListener("keypress", function (event) {
+            if (event.key === "Enter") {
+                sendMessage();
+            }
+        });
+
+        newRoomInput.addEventListener("keypress", function (event) {
+            if (event.key === "Enter") {
+                createRoom();
+            }
+        });
+
+        function sendPrivateMessage() {
+            const receiverConnectionId = privateRecipientSelect.value;
+            const user = userInput.value.trim() || "Anonymous";
+            const message = privateMessageInput.value.trim();
+
+            if (!receiverConnectionId) {
+                alert("Please select a user to send private message");
+                return;
+            }
+
+            if (!message) {
+                return;
+            }
+
+            connection.invoke("SendPrivateMessage", receiverConnectionId, user, message)
+                .catch(function (err) {
+                    console.error("Error sending private message: ", err);
+                });
+
+            privateMessageInput.value = "";
+        }
+
+        sendPrivateButton.addEventListener("click", sendPrivateMessage);
+
+        privateMessageInput.addEventListener("keypress", function (event) {
+            if (event.key === "Enter") {
+                sendPrivateMessage();
+            }
+        });
+    </script>
+</body>
+</html>

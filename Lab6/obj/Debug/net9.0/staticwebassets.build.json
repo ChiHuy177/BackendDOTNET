@@ -1,0 +1,362 @@
+{
+  "Version": 1,
+  "Hash": "+wne1ULn4q5Pkt599WwlybL9S7wpgRGmjsjtmRRI6g0=",
+  "Source": "Lab6",
+  "BasePath": "_content/Lab6",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "Lab6\\wwwroot",
+      "Source": "Lab6",
+      "ContentRoot": "C:\\Users\\Wunhh\\Desktop\\school\\Backend-DEV\\Lab6\\wwwroot\\",
+      "BasePath": "_content/Lab6",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\Wunhh\\Desktop\\school\\Backend-DEV\\Lab6\\obj\\Debug\\net9.0\\compressed\\v0u6jg0w6c-etc5ss2nsb.gz",
+      "SourceId": "Lab6",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Wunhh\\Desktop\\school\\Backend-DEV\\Lab6\\obj\\Debug\\net9.0\\compressed\\",
+      "BasePath": "_content/Lab6",
+      "RelativePath": "index#[.{fingerprint=etc5ss2nsb}]?.html.gz",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Alternative",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "C:\\Users\\Wunhh\\Desktop\\school\\Backend-DEV\\Lab6\\wwwroot\\index.html",
+      "AssetTraitName": "Content-Encoding",
+      "AssetTraitValue": "gzip",
+      "Fingerprint": "y39ahdgh4u",
+      "Integrity": "Ym67mCQjxG39Hykhpn8lfvzpFiaOynBdCDUD8f7yo9U=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "C:\\Users\\Wunhh\\Desktop\\school\\Backend-DEV\\Lab6\\wwwroot\\index.html"
+    },
+    {
+      "Identity": "C:\\Users\\Wunhh\\Desktop\\school\\Backend-DEV\\Lab6\\wwwroot\\index.html",
+      "SourceId": "Lab6",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Wunhh\\Desktop\\school\\Backend-DEV\\Lab6\\wwwroot\\",
+      "BasePath": "_content/Lab6",
+      "RelativePath": "index#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "etc5ss2nsb",
+      "Integrity": "3sPm5cUp1uL7cqg34FqFGX6l3t8/2OnCybqJ+QjaINg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "index.etc5ss2nsb.html",
+      "AssetFile": "C:\\Users\\Wunhh\\Desktop\\school\\Backend-DEV\\Lab6\\obj\\Debug\\net9.0\\compressed\\v0u6jg0w6c-etc5ss2nsb.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000250000000"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3999"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ym67mCQjxG39Hykhpn8lfvzpFiaOynBdCDUD8f7yo9U=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 26 Nov 2025 15:05:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"3sPm5cUp1uL7cqg34FqFGX6l3t8/2OnCybqJ+QjaINg=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "etc5ss2nsb"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-3sPm5cUp1uL7cqg34FqFGX6l3t8/2OnCybqJ+QjaINg="
+        }
+      ]
+    },
+    {
+      "Route": "index.etc5ss2nsb.html",
+      "AssetFile": "C:\\Users\\Wunhh\\Desktop\\school\\Backend-DEV\\Lab6\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "21303"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3sPm5cUp1uL7cqg34FqFGX6l3t8/2OnCybqJ+QjaINg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 26 Nov 2025 15:05:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "etc5ss2nsb"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-3sPm5cUp1uL7cqg34FqFGX6l3t8/2OnCybqJ+QjaINg="
+        }
+      ]
+    },
+    {
+      "Route": "index.etc5ss2nsb.html.gz",
+      "AssetFile": "C:\\Users\\Wunhh\\Desktop\\school\\Backend-DEV\\Lab6\\obj\\Debug\\net9.0\\compressed\\v0u6jg0w6c-etc5ss2nsb.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3999"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ym67mCQjxG39Hykhpn8lfvzpFiaOynBdCDUD8f7yo9U=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 26 Nov 2025 15:05:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "etc5ss2nsb"
+        },
+        {
+          "Name": "label",
+          "Value": "index.html.gz"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ym67mCQjxG39Hykhpn8lfvzpFiaOynBdCDUD8f7yo9U="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "C:\\Users\\Wunhh\\Desktop\\school\\Backend-DEV\\Lab6\\obj\\Debug\\net9.0\\compressed\\v0u6jg0w6c-etc5ss2nsb.gz",
+      "Selectors": [
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip",
+          "Quality": "0.000250000000"
+        }
+      ],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3999"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ym67mCQjxG39Hykhpn8lfvzpFiaOynBdCDUD8f7yo9U=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 26 Nov 2025 15:05:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "W/\"3sPm5cUp1uL7cqg34FqFGX6l3t8/2OnCybqJ+QjaINg=\""
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-3sPm5cUp1uL7cqg34FqFGX6l3t8/2OnCybqJ+QjaINg="
+        }
+      ]
+    },
+    {
+      "Route": "index.html",
+      "AssetFile": "C:\\Users\\Wunhh\\Desktop\\school\\Backend-DEV\\Lab6\\wwwroot\\index.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "21303"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"3sPm5cUp1uL7cqg34FqFGX6l3t8/2OnCybqJ+QjaINg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 26 Nov 2025 15:05:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-3sPm5cUp1uL7cqg34FqFGX6l3t8/2OnCybqJ+QjaINg="
+        }
+      ]
+    },
+    {
+      "Route": "index.html.gz",
+      "AssetFile": "C:\\Users\\Wunhh\\Desktop\\school\\Backend-DEV\\Lab6\\obj\\Debug\\net9.0\\compressed\\v0u6jg0w6c-etc5ss2nsb.gz",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "3999"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Ym67mCQjxG39Hykhpn8lfvzpFiaOynBdCDUD8f7yo9U=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 26 Nov 2025 15:05:44 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Encoding",
+          "Value": "gzip"
+        },
+        {
+          "Name": "Vary",
+          "Value": "Content-Encoding"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Ym67mCQjxG39Hykhpn8lfvzpFiaOynBdCDUD8f7yo9U="
+        }
+      ]
+    }
+  ]
+}

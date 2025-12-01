@@ -1,0 +1,16 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/Lab6/index.etc5ss2nsb.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"etc5ss2nsb"},{"Name":"integrity","Value":"sha256-3sPm5cUp1uL7cqg34FqFGX6l3t8/2OnCybqJ\u002BQjaINg="},{"Name":"label","Value":"_content/Lab6/index.html"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"21303"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u00223sPm5cUp1uL7cqg34FqFGX6l3t8/2OnCybqJ\u002BQjaINg=\u0022"},{"Name":"Last-Modified","Value":"Wed, 26 Nov 2025 15:05:44 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Lab6/index.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\index.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-3sPm5cUp1uL7cqg34FqFGX6l3t8/2OnCybqJ\u002BQjaINg="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"21303"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u00223sPm5cUp1uL7cqg34FqFGX6l3t8/2OnCybqJ\u002BQjaINg=\u0022"},{"Name":"Last-Modified","Value":"Wed, 26 Nov 2025 15:05:44 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

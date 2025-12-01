@@ -1,0 +1,14 @@
+C:\Users\Wunhh\Desktop\school\Backend-DEV\NguyenChiHuy_2131200104_Lab1\bin\Debug\net9.0\NguyenChiHuy_2131200104_Lab1.exe
+C:\Users\Wunhh\Desktop\school\Backend-DEV\NguyenChiHuy_2131200104_Lab1\bin\Debug\net9.0\NguyenChiHuy_2131200104_Lab1.deps.json
+C:\Users\Wunhh\Desktop\school\Backend-DEV\NguyenChiHuy_2131200104_Lab1\bin\Debug\net9.0\NguyenChiHuy_2131200104_Lab1.runtimeconfig.json
+C:\Users\Wunhh\Desktop\school\Backend-DEV\NguyenChiHuy_2131200104_Lab1\bin\Debug\net9.0\NguyenChiHuy_2131200104_Lab1.dll
+C:\Users\Wunhh\Desktop\school\Backend-DEV\NguyenChiHuy_2131200104_Lab1\bin\Debug\net9.0\NguyenChiHuy_2131200104_Lab1.pdb
+C:\Users\Wunhh\Desktop\school\Backend-DEV\NguyenChiHuy_2131200104_Lab1\obj\Debug\net9.0\NguyenChiHuy_2131200104_Lab1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Wunhh\Desktop\school\Backend-DEV\NguyenChiHuy_2131200104_Lab1\obj\Debug\net9.0\NguyenChiHuy_2131200104_Lab1.AssemblyInfoInputs.cache
+C:\Users\Wunhh\Desktop\school\Backend-DEV\NguyenChiHuy_2131200104_Lab1\obj\Debug\net9.0\NguyenChiHuy_2131200104_Lab1.AssemblyInfo.cs
+C:\Users\Wunhh\Desktop\school\Backend-DEV\NguyenChiHuy_2131200104_Lab1\obj\Debug\net9.0\NguyenChiHuy_2131200104_Lab1.csproj.CoreCompileInputs.cache
+C:\Users\Wunhh\Desktop\school\Backend-DEV\NguyenChiHuy_2131200104_Lab1\obj\Debug\net9.0\NguyenChiHuy_2131200104_Lab1.dll
+C:\Users\Wunhh\Desktop\school\Backend-DEV\NguyenChiHuy_2131200104_Lab1\obj\Debug\net9.0\refint\NguyenChiHuy_2131200104_Lab1.dll
+C:\Users\Wunhh\Desktop\school\Backend-DEV\NguyenChiHuy_2131200104_Lab1\obj\Debug\net9.0\NguyenChiHuy_2131200104_Lab1.pdb
+C:\Users\Wunhh\Desktop\school\Backend-DEV\NguyenChiHuy_2131200104_Lab1\obj\Debug\net9.0\NguyenChiHuy_2131200104_Lab1.genruntimeconfig.cache
+C:\Users\Wunhh\Desktop\school\Backend-DEV\NguyenChiHuy_2131200104_Lab1\obj\Debug\net9.0\ref\NguyenChiHuy_2131200104_Lab1.dll

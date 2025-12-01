@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "ManifestType": "Build",
+  "Endpoints": [
+    {
+      "Route": "uploads/Nguyen Chi Huy - CV.o2djuhfdff.pdf",
+      "AssetFile": "uploads/Nguyen Chi Huy - CV.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "84866"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8LqZrpR0VP5S0BU3kuuI+1jIEuKFYXS69qj++PCINNw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 12 Nov 2025 01:29:09 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "o2djuhfdff"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-8LqZrpR0VP5S0BU3kuuI+1jIEuKFYXS69qj++PCINNw="
+        },
+        {
+          "Name": "label",
+          "Value": "uploads/Nguyen Chi Huy - CV.pdf"
+        }
+      ]
+    },
+    {
+      "Route": "uploads/Nguyen Chi Huy - CV.pdf",
+      "AssetFile": "uploads/Nguyen Chi Huy - CV.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "84866"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"8LqZrpR0VP5S0BU3kuuI+1jIEuKFYXS69qj++PCINNw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 12 Nov 2025 01:29:09 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-8LqZrpR0VP5S0BU3kuuI+1jIEuKFYXS69qj++PCINNw="
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/Lab_4/uploads/Nguyen Chi Huy - CV.o2djuhfdff.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\Nguyen Chi Huy - CV.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"o2djuhfdff"},{"Name":"integrity","Value":"sha256-8LqZrpR0VP5S0BU3kuuI\u002B1jIEuKFYXS69qj\u002B\u002BPCINNw="},{"Name":"label","Value":"_content/Lab_4/uploads/Nguyen Chi Huy - CV.pdf"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"84866"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u00228LqZrpR0VP5S0BU3kuuI\u002B1jIEuKFYXS69qj\u002B\u002BPCINNw=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 01:29:09 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/Lab_4/uploads/Nguyen Chi Huy - CV.pdf">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\uploads\Nguyen Chi Huy - CV.pdf'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-8LqZrpR0VP5S0BU3kuuI\u002B1jIEuKFYXS69qj\u002B\u002BPCINNw="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"84866"},{"Name":"Content-Type","Value":"application/pdf"},{"Name":"ETag","Value":"\u00228LqZrpR0VP5S0BU3kuuI\u002B1jIEuKFYXS69qj\u002B\u002BPCINNw=\u0022"},{"Name":"Last-Modified","Value":"Wed, 12 Nov 2025 01:29:09 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>
